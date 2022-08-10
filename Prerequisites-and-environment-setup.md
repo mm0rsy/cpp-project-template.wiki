@@ -11,6 +11,7 @@ The development of this template project was done in a Linux-based environment.
     - ext install ParthR2031.colorful-comments
   - C++
     - ext install ms-vscode.cpptools
+    - ext install DanielLin.auto-header
   - Formatting
     - ext install xaver.clang-format
     - ext install notskm.clang-tidy
