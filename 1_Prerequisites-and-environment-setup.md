@@ -1,9 +1,11 @@
-The development of this template project was done in a Linux-based environment.
+## Summery
+
+:coffee: The development of this template project was done in a Linux-based environment. Therefore, in the following sections we will mention all tools and helpful plugins that can help you during development.
 
 ## Tools
-### VSCode
+### [01] VSCode
 
-- **Extensions**
+#### Extensions
    > Launch VS Code Quick Open (Ctrl+P), paste the following command, and hit Enter
   - Comments
     - ext install aaron-bond.better-comments
